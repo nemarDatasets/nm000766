@@ -1,0 +1,24 @@
+{
+  "participant_id": {
+    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+  },
+  "species": {
+    "Description": "species as given in the source per-subject table or folder layout"
+  },
+  "age": {
+    "Description": "Age as given in the source (participants.tsv, or the recording file header)",
+    "Units": "year"
+  },
+  "sex": {
+    "Description": "Sex as given in the source"
+  },
+  "handedness": {
+    "Description": "Handedness as given in the source"
+  },
+  "strain": {
+    "Description": "strain as given in the source per-subject table or folder layout"
+  },
+  "strain_rrid": {
+    "Description": "strain_rrid as given in the source per-subject table or folder layout"
+  }
+}
