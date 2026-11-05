@@ -1,0 +1,84 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Minhas, Hamza Shabbir": {
+      "orcid": "0000-0001-9528-8163"
+    },
+    "Naseer, Noman": {},
+    "Nazeer, Hammad": {
+      "orcid": "0000-0002-2036-9601",
+      "affiliations": [
+        {
+          "name": "Department of Mechatronics and Biomedical Engineering, Air University, Islamabad, Pakistan"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.31871557",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1109/access.2024.3443066",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000766",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000766",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "fNIRS based dataset for motor task",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "45.55 MB (21 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 20 healthy participants performing a treadmill-based walking (gait) task with rest and gait conditions. Data were acquired with a NIRx system at 760 and 850 nm and are provided in BIDS-NIRS format with SNIRF recordings (about 2.5 hours total). It supports research on fNIRS-based brain-computer interfaces for gait rehabilitation and motor task classification.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at wavelengths of 760 and 850 nm during treadmill walking and rest. Raw recordings were exported to SNIRF and converted to BIDS-NIRS, with events taken from the SNIRF stimulus groups.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "motor task"
+    },
+    {
+      "term": "gait"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "treadmill walking"
+    },
+    {
+      "term": "SNIRF"
+    }
+  ],
+  "source_hash": "bdc4cb78cf3ab7d06501cf15947af13e35532df39fc0e80936da2267629fcb40"
+}
