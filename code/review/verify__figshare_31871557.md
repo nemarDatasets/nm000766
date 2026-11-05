@@ -1,0 +1,5 @@
+VERIFY: RESOLVED
+P1-1 RESOLVED README "Events" now carries events_note naming the 9 recordings without stim (sub-07,12,13,14,15,16,17,19,20) and that sub-20's 22 Rest/Gait events exist only in the processed copy; known_gaps line 60 states .evt/.tri were not read (config configs/figshare_31871557.json events_note + known_gaps[3], snapshot 855021f909). The NEEDS_CODE part (events from a sibling file or .evt) is not implemented; the gap is documented, not filled.
+P1-2 RESOLVED README Known gaps line 57 now says BIDS_out/ is the same processed file (dataType 99999), and line 58 adds the unconverted sub1 BIDS_out recording; neither line contains a date.
+Gate: STATE last line gated_ok (2026-11-05T05:15:29Z, commit 855021f909); gate_report verdict GATE_OK, validator 0 errors, roundtrip 20/20 data_exact, events 243/243, privacy 0 findings.
+Privacy: subject labels sub-01..sub-20 (numeric only). SNIRF metaDataTags hold only SubjectID (= BIDS label), MeasurementDate/Time, units and ManufacturerName (a company, not a person). No personal-name-like values found.

@@ -1,0 +1,577 @@
+{
+ "id": "figshare_31871557",
+ "n_files": 20,
+ "checked": 20,
+ "files": [
+  {
+   "file": "sub-01/nirs/sub-01_task-Motor_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range.",
+    "Unable to map the following column(s) to MNE:\nspecies: n/a\nhandedness: n/a\nstrain: n/a\nstrain_rrid: n/a"
+   ],
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666668,
+   "n_times": 4670,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 22,
+   "annotations": 22,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0024307599999999997
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-02/nirs/sub-02_task-Motor_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range.",
+    "Unable to map the following column(s) to MNE:\nspecies: n/a\nhandedness: n/a\nstrain: n/a\nstrain_rrid: n/a"
+   ],
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666666,
+   "n_times": 4665,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 22,
+   "annotations": 22,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.047040345
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-03/nirs/sub-03_task-Motor_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range.",
+    "Unable to map the following column(s) to MNE:\nspecies: homo sapiens\nhandedness: n/a\nstrain: n/a\nstrain_rrid: n/a"
+   ],
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666666,
+   "n_times": 4683,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 22,
+   "annotations": 22,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.01259642
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-04/nirs/sub-04_task-Motor_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range.",
+    "Unable to map the following column(s) to MNE:\nspecies: n/a\nhandedness: n/a\nstrain: n/a\nstrain_rrid: n/a"
+   ],
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666666,
+   "n_times": 4675,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 22,
+   "annotations": 22,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.033484755
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-05/nirs/sub-05_task-Motor_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range.",
+    "Unable to map the following column(s) to MNE:\nspecies: n/a\nhandedness: n/a\nstrain: n/a\nstrain_rrid: n/a"
+   ],
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666668,
+   "n_times": 4736,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 22,
+   "annotations": 22,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.013790980000000001
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-06/nirs/sub-06_task-Motor_nirs.snirf",
+   "warnings": [
+    "Unable to map the following column(s) to MNE:\nspecies: n/a\nhandedness: n/a\nstrain: n/a\nstrain_rrid: n/a"
+   ],
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666668,
+   "n_times": 4545,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 21,
+   "annotations": 21,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.00840144
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-07/nirs/sub-07_task-Motor_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-07_task-Motor.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpi",
+    "Unable to map the following column(s) to MNE:\nspecies: n/a\nhandedness: n/a\nstrain: n/a\nstrain_rrid: n/a"
+   ],
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666668,
+   "n_times": 4694,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.008576065
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-08/nirs/sub-08_task-Motor_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range.",
+    "Unable to map the following column(s) to MNE:\nspecies: n/a\nhandedness: n/a\nstrain: n/a\nstrain_rrid: n/a"
+   ],
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666668,
+   "n_times": 4623,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 22,
+   "annotations": 22,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.008539870000000001
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-09/nirs/sub-09_task-Motor_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range.",
+    "Unable to map the following column(s) to MNE:\nspecies: n/a\nhandedness: n/a\nstrain: n/a\nstrain_rrid: n/a"
+   ],
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666666,
+   "n_times": 4637,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 22,
+   "annotations": 22,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.00268141
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-10/nirs/sub-10_task-Motor_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range.",
+    "Unable to map the following column(s) to MNE:\nspecies: n/a\nhandedness: n/a\nstrain: n/a\nstrain_rrid: n/a"
+   ],
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666668,
+   "n_times": 4668,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 22,
+   "annotations": 22,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0054205650000000005
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-11/nirs/sub-11_task-Motor_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range.",
+    "Unable to map the following column(s) to MNE:\nspecies: n/a\nhandedness: n/a\nstrain: n/a\nstrain_rrid: n/a"
+   ],
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666666,
+   "n_times": 4732,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 23,
+   "annotations": 23,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.00294043
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-12/nirs/sub-12_task-Motor_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-12_task-Motor.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpi",
+    "Unable to map the following column(s) to MNE:\nspecies: n/a\nhandedness: n/a\nstrain: n/a\nstrain_rrid: n/a"
+   ],
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666666,
+   "n_times": 4684,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.009341474999999998
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-13/nirs/sub-13_task-Motor_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-13_task-Motor.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpi",
+    "Unable to map the following column(s) to MNE:\nspecies: n/a\nhandedness: n/a\nstrain: n/a\nstrain_rrid: n/a"
+   ],
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666666,
+   "n_times": 4626,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.017741095000000002
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-14/nirs/sub-14_task-Motor_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-14_task-Motor.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpi",
+    "Unable to map the following column(s) to MNE:\nspecies: n/a\nhandedness: n/a\nstrain: n/a\nstrain_rrid: n/a"
+   ],
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666666,
+   "n_times": 4678,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.00486926
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-15/nirs/sub-15_task-Motor_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-15_task-Motor.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpi",
+    "Unable to map the following column(s) to MNE:\nspecies: n/a\nhandedness: n/a\nstrain: n/a\nstrain_rrid: n/a"
+   ],
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666666,
+   "n_times": 4674,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.01487244
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-16/nirs/sub-16_task-Motor_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-16_task-Motor.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpi",
+    "Unable to map the following column(s) to MNE:\nspecies: n/a\nhandedness: n/a\nstrain: n/a\nstrain_rrid: n/a"
+   ],
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666666,
+   "n_times": 4676,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.020035779999999996
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-17/nirs/sub-17_task-Motor_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-17_task-Motor.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpi",
+    "Unable to map the following column(s) to MNE:\nspecies: n/a\nhandedness: n/a\nstrain: n/a\nstrain_rrid: n/a"
+   ],
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666668,
+   "n_times": 4738,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.04853167
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-18/nirs/sub-18_task-Motor_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range.",
+    "Unable to map the following column(s) to MNE:\nspecies: n/a\nhandedness: n/a\nstrain: n/a\nstrain_rrid: n/a"
+   ],
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666666,
+   "n_times": 4699,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 23,
+   "annotations": 23,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.00494845
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-19/nirs/sub-19_task-Motor_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-19_task-Motor.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpi",
+    "Unable to map the following column(s) to MNE:\nspecies: n/a\nhandedness: n/a\nstrain: n/a\nstrain_rrid: n/a"
+   ],
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666666,
+   "n_times": 4699,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.00863421
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-20/nirs/sub-20_task-Motor_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-20_task-Motor.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/bpi",
+    "Unable to map the following column(s) to MNE:\nspecies: n/a\nhandedness: n/a\nstrain: n/a\nstrain_rrid: n/a"
+   ],
+   "n_ch": 40,
+   "types": {
+    "fnirs_cw_amplitude": 40
+   },
+   "n_fnirs": 40,
+   "sfreq": 10.172526041666668,
+   "n_times": 4767,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.005006544999999999
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  }
+ ],
+ "n_bad": 0,
+ "types_total": {
+  "fnirs_cw_amplitude": 800
+ },
+ "sfreqs": [
+  10.172526041666666,
+  10.172526041666668
+ ],
+ "annotations_total": 243,
+ "verdict": "LOAD_OK",
+ "seconds": 10.2
+}

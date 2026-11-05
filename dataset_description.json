@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS based dataset for motor task",
+  "Name": "fNIRS during motor tasks for gait-rehabilitation BCI (Minhas et al. 2024)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",

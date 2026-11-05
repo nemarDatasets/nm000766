@@ -1,4 +1,4 @@
-# fNIRS based dataset for motor task
+# fNIRS during motor tasks for gait-rehabilitation BCI (Minhas et al. 2024)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
@@ -59,3 +59,10 @@ The dataset was stored in the Shared Near Infrared File Format (.snirf), a stand
 - sub2.rar, sub11.rar and sub19.rar report CRC errors for the processed copy and the BIDS_out copy (6 members); the raw .snirf in those archives reads fine.
 - NIRx trigger files (.evt, .tri) and .hdr files in the archives were not read; events come only from the raw SNIRF stimulus groups (9 recordings have none).
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/figshare_31871557/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK; channel layout CONSISTENT, 2 outlier recordings.
+- Paper (not included as PDF: licence/availability): https://doi.org/10.1109/access.2024.3443066

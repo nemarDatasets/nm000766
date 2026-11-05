@@ -1,0 +1,20 @@
+{
+ "formats": [
+  "snirf"
+ ],
+ "include_regex": "^sub\\d+\\.rar!sub\\d+/\\d{4}-\\d{2}-\\d{2}_\\d{3}\\.snirf$",
+ "subject_regex": "^sub0*(\\d+)/",
+ "task": "Motor",
+ "subjects_expected": 20,
+ "subjects_evidence": "figshare description: 'Data were collected from 20 participants performing the treadmill-based walking task'; 20 archives sub1.rar..sub20.rar, one raw recording each; depositor BIDS_out uses task-Motor.",
+ "events_note": "The raw NIRx SNIRF exports name the two conditions '0' and '1' (kept as trial_type); the depositor's processed copies of sub1 and sub20 name the conditions Rest and Gait, but the raw files do not state the code-to-label mapping. 9 of 20 recordings (sub-07, sub-12, sub-13, sub-14, sub-15, sub-16, sub-17, sub-19, sub-20) have no stimulus group in the raw SNIRF and therefore no events.tsv; for sub-20 the depositor's processed copy holds 22 Rest/Gait events that are not included here.",
+ "participants_note": [
+  "Population: healthy participants (associated paper); only one per-archive participants.tsv (sub3) gives a species value, other demographics are not in the release."
+ ],
+ "known_gaps": [
+  "each archive also holds a processed copy (<date>_<n>_TLPBW0p3s_THPBW0p01s_ZNORM_BLZA10.snirf: low/high-pass filtered, z-normalised, baseline-corrected; 120 series, SNIRF dataType 99999) and a depositor BIDS_out/ SNIRF that is the same processed file (identical content where readable); only the raw NIRx-exported .snirf (dataType 1) is converted (the .nirs and NIRx raw files in the archives are other exports of the same recording)",
+  "sub1.rar BIDS_out/sub-1 holds a different, shorter processed recording (1904 samples, conditions Rest/Plantar/Dorsi) that is not converted",
+  "sub2.rar, sub11.rar and sub19.rar report CRC errors for the processed copy and the BIDS_out copy (6 members); the raw .snirf in those archives reads fine",
+  "NIRx trigger files (.evt, .tri) and .hdr files in the archives were not read; events come only from the raw SNIRF stimulus groups (9 recordings have none)"
+ ]
+}
