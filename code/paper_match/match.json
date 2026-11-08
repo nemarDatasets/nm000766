@@ -1,0 +1,272 @@
+{
+ "nm": "nm000766",
+ "written_utc": "2026-11-08T17:04:17Z",
+ "matched_against": {
+  "repo": "nemarDatasets/nm000766",
+  "branch": "main",
+  "sha": "5d40f88a3ac88c4646fbb711a37b113b55ad94c0",
+  "commit_date": "2026-11-05T19:42:06+00:00",
+  "commit_subject": "Update NEMAR metadata (pipeline: validated) [skip ci]",
+  "cloned_utc": "2026-11-08T15:51:18Z",
+  "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
+ },
+ "document": {
+  "k": 0,
+  "doi": "10.1109/access.2024.3443066",
+  "title": "Enhancing Classification Accuracy of fNIRS-BCI for Gait Rehabilitation",
+  "source_kind": "open-access PDF (Unpaywall/OpenAlex location)",
+  "source_url": "https://eprints.staffs.ac.uk/8441/1/Enhancing_Classification_Accuracy_of_fNIRS-BCI_for_Gait_Rehabilitation.pdf",
+  "indexed_text": "text/nm000766__0.txt",
+  "kind": "paper",
+  "first_author": "Hamza Shabbir Minhas",
+  "year": 2024,
+  "licence_of_this_copy": "cc-by-nc-nd",
+  "plain_text": "text/nm000766.txt",
+  "meta": "text/nm000766.meta.json"
+ },
+ "association": {
+  "verdict": "confirmed",
+  "evidence": [
+   {
+    "what": "data statement",
+    "paper": "figshare record 'fNIRS based dataset for motor task' by the same authors: 20 participants, treadmill walking (no data statement found in the paper text)",
+    "deposit": "ReferencesAndLinks https://doi.org/10.6084/m9.figshare.31871557 and https://doi.org/10.1109/access.2024.3443066",
+    "quote": "Data were collected from 20 participants performing the treadmill-based walking task.",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.31871557 [repository record (DataCite / repository API); paper doi:10.6084/m9.figshare.31871557; record > description (Abstract), paragraph 4 of text/nm000766__9.txt]"
+   },
+   {
+    "what": "N",
+    "paper": "20 healthy participants",
+    "deposit": "20 sub-* folders, 20 snirf",
+    "quote": "The brain signals were acquired using fNIRS for walking vs rest for twenty healthy participants, having ten trials for each participant.",
+    "location": "page 1",
+    "source": "https://eprints.staffs.ac.uk/8441/1/Enhancing_Classification_Accuracy_of_fNIRS-BCI_for_Gait_Rehabilitation.pdf [open-access PDF (Unpaywall/OpenAlex location); paper doi:10.1109/access.2024.3443066; page 1, paragraph 4 of text/nm000766__0.txt]"
+   },
+   {
+    "what": "task",
+    "paper": "20-s treadmill walking vs rest, 10 trials",
+    "deposit": "TaskName Motor",
+    "quote": "After the initial rest period, a 20-second walking task was performed where participants were instructed to focus on maintaining a proper gait cycle on the treadmill.",
+    "location": "page 3",
+    "source": "https://eprints.staffs.ac.uk/8441/1/Enhancing_Classification_Accuracy_of_fNIRS-BCI_for_Gait_Rehabilitation.pdf [open-access PDF (Unpaywall/OpenAlex location); paper doi:10.1109/access.2024.3443066; page 3, paragraph 25 of text/nm000766__0.txt]"
+   },
+   {
+    "what": "device",
+    "paper": "NIRx NIRSport2, 8 sources x 8 detectors, 20 channels, 3 cm, motor cortex",
+    "deposit": "NIRx; 8 sources, 8 detectors; 20 pairs; 10.1725 Hz; 760/850",
+    "quote": "Data was recorded using continuouswave NIRSport2 fNIRS system and Aurora Software made by NIRx Medical Technologies, Germany.",
+    "location": "page 3",
+    "source": "https://eprints.staffs.ac.uk/8441/1/Enhancing_Classification_Accuracy_of_fNIRS-BCI_for_Gait_Rehabilitation.pdf [open-access PDF (Unpaywall/OpenAlex location); paper doi:10.1109/access.2024.3443066; page 3, paragraph 23 of text/nm000766__0.txt]"
+   },
+   {
+    "what": "authors",
+    "paper": "Minhas H.S. (first author), Naseer N., Nazeer H. et al. (Air University)",
+    "deposit": "Authors: Minhas, Naseer, Nazeer"
+   },
+   {
+    "what": "dates",
+    "paper": "IEEE Access 2024",
+    "deposit": "figshare record 2026; Name '(Minhas et al. 2024)'"
+   }
+  ],
+  "note": null
+ },
+ "fields": [
+  {
+   "fact": "device.make",
+   "deposit": {
+    "value": "NIRx Medizintechnik GmbH",
+    "file": "sub-01/nirs/sub-01_task-Motor_nirs.json (Manufacturer; 1 distinct value(s) over 20 sidecars)"
+   },
+   "paper": {
+    "value": "NIRx",
+    "quote": "Data was recorded using continuouswave NIRSport2 fNIRS system and Aurora Software made by NIRx Medical Technologies, Germany.",
+    "location": "page 3",
+    "source": "https://eprints.staffs.ac.uk/8441/1/Enhancing_Classification_Accuracy_of_fNIRS-BCI_for_Gait_Rehabilitation.pdf [open-access PDF (Unpaywall/OpenAlex location); paper doi:10.1109/access.2024.3443066; page 3, paragraph 23 of text/nm000766__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "device.model",
+   "deposit": null,
+   "paper": {
+    "value": "NIRSport2",
+    "quote": "Data was recorded using continuouswave NIRSport2 fNIRS system and Aurora Software made by NIRx Medical Technologies, Germany.",
+    "location": "page 3",
+    "source": "https://eprints.staffs.ac.uk/8441/1/Enhancing_Classification_Accuracy_of_fNIRS-BCI_for_Gait_Rehabilitation.pdf [open-access PDF (Unpaywall/OpenAlex location); paper doi:10.1109/access.2024.3443066; page 3, paragraph 23 of text/nm000766__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.n_sources",
+   "deposit": {
+    "value": 8,
+    "file": "sub-01/nirs/sub-01_task-Motor_nirs.json (NIRSSourceOptodeCount; 1 distinct value(s) over 20 sidecars)"
+   },
+   "paper": {
+    "value": 8,
+    "quote": "20 channels were used to record brain signals with a setup of 8 emitters and 8 detectors positioned 3 cm from each other",
+    "location": "page 3",
+    "source": "https://eprints.staffs.ac.uk/8441/1/Enhancing_Classification_Accuracy_of_fNIRS-BCI_for_Gait_Rehabilitation.pdf [open-access PDF (Unpaywall/OpenAlex location); paper doi:10.1109/access.2024.3443066; page 3, paragraph 25 of text/nm000766__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.n_detectors",
+   "deposit": {
+    "value": 8,
+    "file": "sub-01/nirs/sub-01_task-Motor_nirs.json (NIRSDetectorOptodeCount; 1 distinct value(s) over 20 sidecars)"
+   },
+   "paper": {
+    "value": 8,
+    "quote": "20 channels were used to record brain signals with a setup of 8 emitters and 8 detectors positioned 3 cm from each other",
+    "location": "page 3",
+    "source": "https://eprints.staffs.ac.uk/8441/1/Enhancing_Classification_Accuracy_of_fNIRS-BCI_for_Gait_Rehabilitation.pdf [open-access PDF (Unpaywall/OpenAlex location); paper doi:10.1109/access.2024.3443066; page 3, paragraph 25 of text/nm000766__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.n_channels",
+   "deposit": {
+    "value": 20,
+    "file": "sub-01/nirs/sub-01_task-Motor_channels.tsv and the other *_channels.tsv (distinct source-detector pairs per file)"
+   },
+   "paper": {
+    "value": 20,
+    "quote": "A network of 20 channels using 8 sources and 8 detector pairs was established.",
+    "location": "page 3",
+    "source": "https://eprints.staffs.ac.uk/8441/1/Enhancing_Classification_Accuracy_of_fNIRS-BCI_for_Gait_Rehabilitation.pdf [open-access PDF (Unpaywall/OpenAlex location); paper doi:10.1109/access.2024.3443066; page 3, paragraph 22 of text/nm000766__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.sd_distance_mm",
+   "deposit": null,
+   "paper": {
+    "value": 30,
+    "quote": "A fixed distance of 3 cm was kept between both sources and detectors",
+    "location": "page 3",
+    "source": "https://eprints.staffs.ac.uk/8441/1/Enhancing_Classification_Accuracy_of_fNIRS-BCI_for_Gait_Rehabilitation.pdf [open-access PDF (Unpaywall/OpenAlex location); paper doi:10.1109/access.2024.3443066; page 3, paragraph 23 of text/nm000766__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.system",
+   "deposit": {
+    "value": "Other (mm)",
+    "file": "sub-01/nirs/sub-01_coordsystem.json (NIRSCoordinateSystem / Units)"
+   },
+   "paper": {
+    "value": "10-20",
+    "quote": "Position of optodes were aligned according to the EEG 10-20 system [16], [33].",
+    "location": "page 3",
+    "source": "https://eprints.staffs.ac.uk/8441/1/Enhancing_Classification_Accuracy_of_fNIRS-BCI_for_Gait_Rehabilitation.pdf [open-access PDF (Unpaywall/OpenAlex location); paper doi:10.1109/access.2024.3443066; page 3, paragraph 24 of text/nm000766__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.regions",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "motor cortex"
+    ],
+    "quote": "Optodes placement on the motor cortex region of the brain.",
+    "location": "page 3",
+    "source": "https://eprints.staffs.ac.uk/8441/1/Enhancing_Classification_Accuracy_of_fNIRS-BCI_for_Gait_Rehabilitation.pdf [open-access PDF (Unpaywall/OpenAlex location); paper doi:10.1109/access.2024.3443066; page 3, paragraph 25 of text/nm000766__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.n",
+   "deposit": {
+    "value": 20,
+    "file": "sub-* folders (20); participants.tsv rows 20"
+   },
+   "paper": {
+    "value": 20,
+    "quote": "SUBJECTS Twenty young and healthy participants with an average age of 22.5 years were included in the study.",
+    "location": "page 2",
+    "source": "https://eprints.staffs.ac.uk/8441/1/Enhancing_Classification_Accuracy_of_fNIRS-BCI_for_Gait_Rehabilitation.pdf [open-access PDF (Unpaywall/OpenAlex location); paper doi:10.1109/access.2024.3443066; page 2, paragraph 20 of text/nm000766__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "participants.age_mean",
+   "deposit": null,
+   "paper": {
+    "value": 22.5,
+    "quote": "SUBJECTS Twenty young and healthy participants with an average age of 22.5 years were included in the study.",
+    "location": "page 2",
+    "source": "https://eprints.staffs.ac.uk/8441/1/Enhancing_Classification_Accuracy_of_fNIRS-BCI_for_Gait_Rehabilitation.pdf [open-access PDF (Unpaywall/OpenAlex location); paper doi:10.1109/access.2024.3443066; page 2, paragraph 20 of text/nm000766__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.age_unit",
+   "deposit": null,
+   "paper": {
+    "value": "years",
+    "quote": "SUBJECTS Twenty young and healthy participants with an average age of 22.5 years were included in the study.",
+    "location": "page 2",
+    "source": "https://eprints.staffs.ac.uk/8441/1/Enhancing_Classification_Accuracy_of_fNIRS-BCI_for_Gait_Rehabilitation.pdf [open-access PDF (Unpaywall/OpenAlex location); paper doi:10.1109/access.2024.3443066; page 2, paragraph 20 of text/nm000766__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.population",
+   "deposit": null,
+   "paper": {
+    "value": "adults",
+    "quote": "SUBJECTS Twenty young and healthy participants with an average age of 22.5 years were included in the study.",
+    "location": "page 2",
+    "source": "https://eprints.staffs.ac.uk/8441/1/Enhancing_Classification_Accuracy_of_fNIRS-BCI_for_Gait_Rehabilitation.pdf [open-access PDF (Unpaywall/OpenAlex location); paper doi:10.1109/access.2024.3443066; page 2, paragraph 20 of text/nm000766__0.txt]"
+   },
+   "verdict": "fill",
+   "note": "healthy young adults"
+  }
+ ],
+ "ethics": {
+  "committee": {
+   "value": "Ethical Committee, Air University",
+   "quote": "The experiment was approved by the Ethical Committee, Air University under approval number AU/EA/2021/03/002.",
+   "location": "page 2",
+   "source": "https://eprints.staffs.ac.uk/8441/1/Enhancing_Classification_Accuracy_of_fNIRS-BCI_for_Gait_Rehabilitation.pdf [open-access PDF (Unpaywall/OpenAlex location); paper doi:10.1109/access.2024.3443066; page 2, paragraph 20 of text/nm000766__0.txt]"
+  },
+  "protocol_number": {
+   "value": "AU/EA/2021/03/002",
+   "quote": "The experiment was approved by the Ethical Committee, Air University under approval number AU/EA/2021/03/002.",
+   "location": "page 2",
+   "source": "https://eprints.staffs.ac.uk/8441/1/Enhancing_Classification_Accuracy_of_fNIRS-BCI_for_Gait_Rehabilitation.pdf [open-access PDF (Unpaywall/OpenAlex location); paper doi:10.1109/access.2024.3443066; page 2, paragraph 20 of text/nm000766__0.txt]"
+  },
+  "consent": {
+   "value": "written consent after a detailed explanation",
+   "quote": "Before data acquisition, each participant provided written consent after receiving a detailed explanation about the research.",
+   "location": "page 3",
+   "source": "https://eprints.staffs.ac.uk/8441/1/Enhancing_Classification_Accuracy_of_fNIRS-BCI_for_Gait_Rehabilitation.pdf [open-access PDF (Unpaywall/OpenAlex location); paper doi:10.1109/access.2024.3443066; page 3, paragraph 21 of text/nm000766__0.txt]"
+  }
+ },
+ "name_check": {
+  "name": "fNIRS during motor tasks for gait-rehabilitation BCI (Minhas et al. 2024)",
+  "parsed": {
+   "surname": "Minhas",
+   "year": 2024
+  },
+  "document_first_author": "Hamza Shabbir Minhas",
+  "document_year": 2024,
+  "mismatches": []
+ },
+ "_paperenrich": {
+  "written_by": "paperenrich writer lane (subagent 9150a19c)",
+  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "withheld_paths": [],
+  "copy_licence": "cc-by-nc-nd",
+  "quotes": "short (copy licence does not allow redistribution)",
+  "NIRSPlacementScheme_rule": {
+   "class": "descriptive",
+   "why": "custom/relative placement: short description from the facts-lane placement facts"
+  },
+  "cap_rule": "no holder fact"
+ }
+}

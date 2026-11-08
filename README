@@ -66,3 +66,15 @@ The dataset was stored in the Shared Near Infrared File Format (.snirf), a stand
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 2 outlier recordings.
 - Paper (not included as PDF: licence/availability): https://doi.org/10.1109/access.2024.3443066
+
+## Paper and verification
+
+- Paper: Hamza Shabbir Minhas (first author) (2024). Enhancing Classification Accuracy of fNIRS-BCI for Gait Rehabilitation. IEEE Access. https://doi.org/10.1109/access.2024.3443066
+- Association with this dataset: confirmed (data statement: figshare record 'fNIRS based dataset for motor task' by the same authors: 20 participants, treadmill walking (no data statement found in the pap [...]; N: 20 healthy participants / deposit 20 sub-* folders, 20 snirf; task: 20-s treadmill walking vs rest, 10 trials / deposit TaskName Motor; device: NIRx NIRSport2, 8 sources x 8 detectors, 20 channels, 3 cm, motor cortex / deposit NIRx; 8 sources, 8 detectors; 20 pairs; 10.1725 Hz; 760/850; authors: Minhas H.S. (first author), Naseer N., Nazeer H. et al. (Air University) / deposit Authors: Minhas, Naseer, Nazeer).
+- Checked against this deposit at commit 5d40f88a3ac8 (facts-lane match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- No copy of the paper in this deposit: the licence of the available copy (cc-by-nc-nd) does not allow redistribution; citation and short quotes only.
+- Agrees (5): device.make (NIRx); placement.n_sources (8); placement.n_detectors (8); placement.n_channels (20); participants.n (20).
+- Filled in from the paper (3): ManufacturersModelName = NIRSport2 in *_nirs.json (20 files) (doi:10.1109/access.2024.3443066, page 3, paragraph 23); NIRSPlacementScheme = montage according to the 10-20 system, over motor cortex (see README) in *_nirs.json (20 files) (doi:10.1109/access.2024.3443066, page 3, paragraph 24; rule: descriptive); EthicsApprovals = The experiment was approved by the Ethical Committee, Air University under approval number AU/EA/2021/03/002. in dataset_description.json (doi:10.1109/access.2024.3443066, page 2, paragraph 20).
+- Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (5): placement.sd_distance_mm (30); placement.regions (motor cortex); participants.age_mean (22.5); participants.age_unit (years); participants.population (adults).
+- Disagrees (0): nothing.
+- Ethics (paper): "The experiment was approved by the Ethical Committee, Air University under approval number AU/EA/2021/03/002." (doi:10.1109/access.2024.3443066, page 2, paragraph 20); consent: "Before data acquisition, each participant provided written consent after receiving a detailed explanation about the research.".

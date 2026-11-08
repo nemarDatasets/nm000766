@@ -26,5 +26,8 @@
       "URL": "https://doi.org/10.6084/m9.figshare.31871557"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1109/access.2024.3443066)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1109/access.2024.3443066).",
+  "EthicsApprovals": [
+    "The experiment was approved by the Ethical Committee, Air University under approval number AU/EA/2021/03/002."
+  ]
 }
