@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS during motor tasks for gait-rehabilitation BCI (Minhas et al. 2024)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 20 healthy participants performing a treadmill-based walking task alternating with rest, collected to support brain-computer interface (BCI) development for gait rehabilitation. Data were acquired over the motor cortex with a NIRx NIRSport2 system (8 sources, 8 detectors, 20 channels; 760 and 850 nm). This copy is a BIDS-NIRS conversion of the public figshare release in SNIRF format.",
-  "methods_description": "Recordings were made with a NIRx NIRSport2 continuous-wave fNIRS system (8 sources, 8 detectors, 20 channels, 3 cm separation, wavelengths 760/850 nm, about 10.17 Hz) placed over the motor cortex according to the 10-20 system. Participants performed 20-s treadmill walking blocks versus rest, with 10 trials each. Raw SNIRF files were converted to BIDS-NIRS without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 20 healthy participants performing treadmill-based walking versus rest, collected to support brain-computer interface (BCI) development for gait rehabilitation. Data were acquired over the motor cortex with a NIRx NIRSport2 system at 760 and 850 nm and are provided in BIDS-NIRS format as SNIRF files. It is a BIDS conversion of a public figshare release.",
+  "methods_description": "Recordings were acquired with a NIRx NIRSport2 system (8 sources, 8 detectors, 20 channels, 3 cm separation) placed over the motor cortex according to the 10-20 system, sampling at about 10.17 Hz at 760 and 850 nm. Participants performed 20-s treadmill walking versus rest blocks, 10 trials each.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -39,9 +39,7 @@
       "term": "motor cortex"
     },
     {
-      "term": "Walking",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D016138"
+      "term": "treadmill walking"
     }
   ],
   "related_identifiers": [
@@ -85,5 +83,10 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "e3c139989dbb870fa78efde98c6739c53b71a37c3b9dafb706363415d2b20852"
+  "funding_references": [
+    {
+      "funder_name": "Gulf University for Science and Technology"
+    }
+  ],
+  "source_hash": "b1b280b41bb0c9c6c1835eb6a8fbfefe06acab6bb27db28b92d3c366bf056482"
 }
