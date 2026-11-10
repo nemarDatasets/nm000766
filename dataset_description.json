@@ -29,5 +29,8 @@
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1109/access.2024.3443066).",
   "EthicsApprovals": [
     "The experiment was approved by the Ethical Committee, Air University under approval number AU/EA/2021/03/002."
+  ],
+  "Funding": [
+    "Gulf University for Science and Technology"
   ]
 }
