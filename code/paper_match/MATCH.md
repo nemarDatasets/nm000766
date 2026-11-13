@@ -2,7 +2,7 @@
 
 - Paper: Hamza Shabbir Minhas (first author) (2024). Enhancing Classification Accuracy of fNIRS-BCI for Gait Rehabilitation. IEEE Access. https://doi.org/10.1109/access.2024.3443066
 - Association: confirmed (data statement: figshare record 'fNIRS based dataset for motor task' by the same authors: 20 participants, treadmill walking (no data statement found in the pap [...]; N: 20 healthy participants / deposit 20 sub-* folders, 20 snirf; task: 20-s treadmill walking vs rest, 10 trials / deposit TaskName Motor; device: NIRx NIRSport2, 8 sources x 8 detectors, 20 channels, 3 cm, motor cortex / deposit NIRx; 8 sources, 8 detectors; 20 pairs; 10.1725 Hz; 760/850; authors: Minhas H.S. (first author), Naseer N., Nazeer H. et al. (Air University) / deposit Authors: Minhas, Naseer, Nazeer).
-- Match made by the facts lane against commit 5d40f88a3ac88c4646fbb711a37b113b55ad94c0; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit 5d40f88a3ac8 of this dataset.
 - Licence of the copy used: cc-by-nc-nd (no redistribution: quotes cut to 200 characters).
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
