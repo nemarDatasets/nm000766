@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS during motor tasks for gait-rehabilitation BCI (Minhas et al. 2024)",
+  "Name": "fNIRS with motion during treadmill walking for a gait BCI in healthy participants (Shabbir Minhas et al. 2024)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -16,7 +16,7 @@
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "855021f909",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "CodeURL": "https://github.com/nemarDatasets/nm000766/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
     }
   ],

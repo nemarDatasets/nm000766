@@ -1,4 +1,6 @@
-# fNIRS during motor tasks for gait-rehabilitation BCI (Minhas et al. 2024)
+# fNIRS with motion during treadmill walking for a gait BCI in healthy participants (Shabbir Minhas et al. 2024)
+
+[![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1109%2Faccess.2024.3443066-blue)](https://doi.org/10.1109/access.2024.3443066)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
