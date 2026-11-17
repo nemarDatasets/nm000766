@@ -1,3 +1,6 @@
+1.0.7
+  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
+
 1.0.6
   - Name changed to "fNIRS with motion during treadmill walking for a gait BCI in healthy participants (Shabbir Minhas et al. 2024)" (was "fNIRS during motor tasks for gait-rehabilitation BCI (Minhas et al. 2024)"); README title updated to match
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
