@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS with motion during treadmill walking for a gait BCI in healthy participants (Shabbir Minhas et al. 2024)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 20 healthy participants performing a treadmill-based walking task alternating with rest, collected to support a gait brain-computer interface for rehabilitation. Data were acquired with a NIRx NIRSport2 system (8 sources, 8 detectors, 760/850 nm) over the motor cortex and are provided in SNIRF format, converted to BIDS-NIRS.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 (8 sources x 8 detectors, 20 channels, 3 cm separation, about 10.17 Hz, wavelengths 760 and 850 nm) over the motor cortex using a 10-20 based montage. Participants performed 20-s treadmill walking versus rest blocks, with 10 trials per participant. Raw SNIRF recordings were converted to BIDS without filtering or resampling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 20 healthy participants performing a treadmill walking task alternating with rest, collected for a gait-rehabilitation brain-computer interface (BCI). Data were acquired with a NIRx NIRSport2 system over the motor cortex at 760 and 850 nm and are provided in SNIRF format, converted to BIDS-NIRS. The recordings include motion during walking, which supports work on fNIRS-BCI classification for gait rehabilitation.",
+  "methods_description": "20 healthy participants performed a treadmill walking task (about 20 s of walking versus rest, 10 trials) while fNIRS was recorded with a NIRx NIRSport2 (8 sources, 8 detectors, 20 channels, 3 cm separation, 10-20 montage over motor cortex, 10.17 Hz, 760/850 nm wavelengths). Raw continuous-wave intensity data were converted to SNIRF/BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,7 +25,14 @@
       "term": "fNIRS"
     },
     {
-      "term": "brain-computer interface"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
       "term": "gait rehabilitation"
@@ -35,12 +42,6 @@
     },
     {
       "term": "motor cortex"
-    },
-    {
-      "term": "motion artifacts"
-    },
-    {
-      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -89,5 +90,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "f81d96043bec821a6164e186ef8ec3509d5036c078df89f0bb22f917f97c4c2a"
+  "source_hash": "6188cc9cb08c5bc9634a5ea11e9809d0895566995f1d03806d8fd107abbc521f"
 }
