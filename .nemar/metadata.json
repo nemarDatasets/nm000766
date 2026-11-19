@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS with motion during treadmill walking for a gait BCI in healthy participants (Shabbir Minhas et al. 2024)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 20 healthy participants performing a treadmill walking task alternating with rest, collected for a gait-rehabilitation brain-computer interface (BCI). Data were acquired with a NIRx NIRSport2 system over the motor cortex at 760 and 850 nm and are provided in SNIRF format, converted to BIDS-NIRS. The recordings include motion during walking, which supports work on fNIRS-BCI classification for gait rehabilitation.",
-  "methods_description": "20 healthy participants performed a treadmill walking task (about 20 s of walking versus rest, 10 trials) while fNIRS was recorded with a NIRx NIRSport2 (8 sources, 8 detectors, 20 channels, 3 cm separation, 10-20 montage over motor cortex, 10.17 Hz, 760/850 nm wavelengths). Raw continuous-wave intensity data were converted to SNIRF/BIDS without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 20 healthy participants performing a treadmill walking task alternating with rest, collected to support a gait-rehabilitation brain-computer interface. Recordings were made with a NIRx NIRSport2 system (760 and 850 nm) over the motor cortex and are provided in BIDS-NIRS format as SNIRF files. The data allow study of fNIRS signals recorded during walking motion and evaluation of classification approaches for gait BCIs.",
+  "methods_description": "Data were recorded with a NIRx NIRSport2 continuous-wave fNIRS system using 8 sources and 8 detectors (20 channels, 3 cm separation) positioned over the motor cortex according to the 10-20 system. Participants performed 20-second treadmill walking trials alternating with rest (10 trials), with a sampling rate of about 10.17 Hz at 760 and 850 nm.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,9 +30,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "term": "brain-computer interface"
     },
     {
       "term": "gait rehabilitation"
@@ -90,5 +88,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "6188cc9cb08c5bc9634a5ea11e9809d0895566995f1d03806d8fd107abbc521f"
+  "source_hash": "92c26a743f91bbe57aa180239a9dcd6c27a319b86533bb1c6d7af4c3ae22bed8"
 }
