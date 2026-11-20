@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS with motion during treadmill walking for a gait BCI in healthy participants (Shabbir Minhas et al. 2024)",
+  "Name": "fNIRS based dataset for motor task",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
