@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS based dataset for motor task",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 20 healthy participants performing a treadmill-based walking task alternated with rest, intended for gait brain-computer interface research. Data were acquired with a NIRx NIRSport2 system (8 sources, 8 detectors, 760/850 nm) over the motor cortex and are provided in BIDS-NIRS format with SNIRF files. It is a BIDS conversion of a public figshare release associated with a study on improving fNIRS-BCI classification accuracy for gait rehabilitation.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 (8 sources, 8 detectors, 20 channels, 3 cm separation, wavelengths 760 and 850 nm, about 10.17 Hz) placed over the motor cortex following the 10-20 system. Participants performed 20-s treadmill walking blocks versus rest, with 10 trials each. Raw continuous-wave SNIRF files were converted to BIDS without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 20 healthy participants performing a treadmill-based walking task alternating with rest, collected to support a gait brain-computer interface. Recordings were acquired with a NIRx NIRSport2 system (760 and 850 nm) over the motor cortex and are provided in BIDS-NIRS format as SNIRF files. It is a BIDS conversion of a public figshare release associated with a study on improving fNIRS-BCI classification accuracy for gait rehabilitation.",
+  "methods_description": "fNIRS data were recorded with a NIRx NIRSport2 device using 8 sources and 8 detectors forming 20 channels over the motor cortex (10-20 system placement, 3 cm separation) at about 10.17 Hz with wavelengths of 760 and 850 nm. Participants performed 20-second treadmill walking blocks alternating with rest over 10 trials. Raw SNIRF files were converted to BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -39,12 +39,10 @@
       "term": "treadmill walking"
     },
     {
-      "term": "Motor Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
+      "term": "motor cortex"
     },
     {
-      "term": "SNIRF"
+      "term": "rehabilitation"
     }
   ],
   "related_identifiers": [
@@ -93,5 +91,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "f1a4489a974a43f76e03b29811dc48b757456f044b440f67de65a500f3df611d"
+  "source_hash": "44302a7ac925487251549bd3d2b4dee61d37c1211e257228ad1e0d7f3885e337"
 }
