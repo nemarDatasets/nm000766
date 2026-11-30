@@ -1,3 +1,7 @@
+1.0.13 2026-11-29
+  - README title set to the dataset Name "fNIRS based dataset for motor task" (it was "fNIRS with motion during treadmill walking for a gait BCI in healthy participants (Shabbir Minhas et al. 2024)").
+  - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
+
 1.0.12 2026-11-29
   - SNIRF metadata scrubbed in 20 BIDS recording(s): MeasurementDate set to 1 January of the recording year (20 tag(s) over tree and archives). Signal data unchanged.
   - Removed (images, documents or editor debris flagged by the identifier screen; none is a recording): code/qc/ (3: channels_distribution.png, channels_quality.png, channels_sd_heatmap.png).
