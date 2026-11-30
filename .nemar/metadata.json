@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS based dataset for motor task",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 20 healthy participants performing a treadmill-based walking task alternating with rest, intended for a gait brain-computer interface. Data were acquired with a NIRx NIRSport2 system (8 sources, 8 detectors, 20 channels, 760/850 nm) over the motor cortex and are provided in SNIRF format converted to BIDS-NIRS. The release supports research on fNIRS-BCI classification for gait rehabilitation.",
-  "methods_description": "Recordings were made with a NIRx NIRSport2 (8 sources, 8 detectors, 20 channels, 3 cm separation, wavelengths 760 and 850 nm, about 10.17 Hz sampling) placed over the motor cortex according to the 10-20 system. Participants performed 20-second treadmill walking blocks versus rest, with 10 trials. Raw continuous-wave intensity data were converted to SNIRF/BIDS without filtering or resampling.",
+  "description": "A functional near-infrared spectroscopy (fNIRS) dataset recorded from 20 healthy participants performing a treadmill-based walking task alternating with rest, intended for gait-related brain-computer interface research. Recordings were acquired over the motor cortex with a NIRx NIRSport2 system (760 and 850 nm) and are provided in BIDS-NIRS format using SNIRF files.",
+  "methods_description": "fNIRS recordings were acquired with a NIRx NIRSport2 device using 8 sources and 8 detectors (20 channels, 3 cm separation) placed over the motor cortex according to the 10-20 system, sampled at about 10.17 Hz at 760 and 850 nm. Participants performed 20-s treadmill walking versus rest blocks over 10 trials. Raw SNIRF files were converted to BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,19 +28,16 @@
       "term": "Near-infrared spectroscopy"
     },
     {
-      "term": "brain-computer interface"
-    },
-    {
       "term": "gait"
     },
     {
-      "term": "treadmill walking"
+      "term": "brain-computer interface"
     },
     {
       "term": "motor cortex"
     },
     {
-      "term": "rehabilitation"
+      "term": "treadmill walking"
     }
   ],
   "related_identifiers": [
@@ -81,7 +78,6 @@
   "formats": [
     ".json",
     ".md",
-    ".png",
     ".py",
     ".rar",
     ".sh",
@@ -90,5 +86,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "2bd96fb8676f1d8f983f3aca9a422bc29e1b6013e3de5266c122ca1d9bbf73f5"
+  "source_hash": "f1a4489a974a43f76e03b29811dc48b757456f044b440f67de65a500f3df611d"
 }
