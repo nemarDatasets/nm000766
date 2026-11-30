@@ -21,3 +21,7 @@ Every original file was screened (archives and office files member by member, HD
 
 - Not included as PDF (licence_not_allowed: the open-access licence does not allow redistribution (cc-by-nc-nd)). Citation: Enhancing Classification Accuracy of fNIRS-BCI for Gait Rehabilitation, IEEE Access 2024, https://doi.org/10.1109/access.2024.3443066.
 
+
+## Changes in version 1.0.12 (2026-11-29)
+
+Files under sourcedata/ were edited for the identifier screen; see CHANGES 1.0.12 for the list. The upstream record (SourceDatasets) still holds the original files.
