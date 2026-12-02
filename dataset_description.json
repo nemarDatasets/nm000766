@@ -22,7 +22,7 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.6084/m9.figshare.31871557",
+      "DOI": "10.6084/m9.figshare.31871557",
       "URL": "https://doi.org/10.6084/m9.figshare.31871557"
     }
   ],
@@ -33,5 +33,5 @@
   "Funding": [
     "Gulf University for Science and Technology"
   ],
-  "Version": "1.0.13"
+  "Version": "1.0.14"
 }

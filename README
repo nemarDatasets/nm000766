@@ -10,6 +10,11 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 The dataset was stored in the Shared Near Infrared File Format (.snirf), a standardised format developed for the storage, exchange, and analysis of fNIRS recordings. Data were collected from 20 participants performing the treadmill-based walking task. Each participant's recordings were organised [...]
 
+
+## Citation and contact
+
+Minhas, Hamza Shabbir, Naseer, Noman, Nazeer, Hammad. "fNIRS based dataset for motor task". https://doi.org/10.6084/m9.figshare.31871557. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 
 - Repository: figshare (figshare:31871557)
@@ -19,6 +24,17 @@ The dataset was stored in the Shared Near Infrared File Format (.snirf), a stand
 - Publication year: 2026
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
 - Associated paper: doi:10.1109/access.2024.3443066 (Enhancing Classification Accuracy of fNIRS-BCI for Gait Rehabilitation) [paper link (confirmed, repo)]
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: The experiment was approved by the Ethical Committee, Air University under approval number AU/EA/2021/03/002..
+
+
+## At a glance
+
+- 20 participant(s); 20 SNIRF recording(s); task(s): Motor; device (sidecar): NIRx Medizintechnik GmbH NIRSport2; sampling 10.1725 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
