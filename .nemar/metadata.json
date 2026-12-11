@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS based dataset for motor task",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 20 healthy participants performing a treadmill-based walking task alternating with rest, collected for gait rehabilitation brain-computer interface research. Recordings were acquired with a NIRx NIRSport2 system (760/850 nm) over the motor cortex and are provided in SNIRF format organised as BIDS-NIRS. The release is a signal-identical BIDS conversion of the original figshare deposit.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 (8 sources, 8 detectors, 20 channels, 3 cm separation) over the motor cortex at 10.1725 Hz with wavelengths of 760 and 850 nm. Participants alternated 20-s treadmill walking and rest blocks for 10 trials. Recordings were stored as SNIRF and converted to BIDS without filtering or resampling.",
+  "description": "A continuous-wave fNIRS dataset recorded from 20 participants performing a treadmill-walking motor task. Data were acquired with a NIRx NIRSport2 system (8 sources, 8 detectors, 760 and 850 nm) and converted to BIDS-NIRS with SNIRF recordings. The dataset supports fNIRS-based brain-computer interface research for gait rehabilitation.",
+  "methods_description": "Recordings were acquired on a NIRx NIRSport2 system at 10.1725 Hz with 8 sources and 8 detectors, giving 20 source-detector pairs at 760 and 850 nm (40 channels per recording). Participants performed a treadmill-walking motor task. Ethical approval was granted by the Ethical Committee of Air University.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,19 +28,16 @@
       "term": "near-infrared spectroscopy"
     },
     {
-      "term": "brain-computer interface"
-    },
-    {
-      "term": "gait rehabilitation"
+      "term": "motor task"
     },
     {
       "term": "treadmill walking"
     },
     {
-      "term": "motor cortex"
+      "term": "brain-computer interface"
     },
     {
-      "term": "SNIRF"
+      "term": "gait rehabilitation"
     }
   ],
   "related_identifiers": [
@@ -63,6 +60,11 @@
       "identifier": "https://nemar.org/dataset/nm000766",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.6084/m9.figshare.31871557.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "funding_references": [
@@ -79,15 +81,15 @@
     "560 MB (61 files)"
   ],
   "formats": [
+    ".html",
     ".json",
     ".md",
     ".py",
-    ".rar",
     ".sh",
     ".snirf",
     ".tsv",
     ".txt",
     ".yml"
   ],
-  "source_hash": "2d16573db6f3dcab44f00a4068497f9e06d9d8f6c53663f320db5e8f98a5c991"
+  "source_hash": "0c74f5b76427fa1a015affc362bb1efb1e38a416dcdb96975b0c52a321578e1b"
 }
