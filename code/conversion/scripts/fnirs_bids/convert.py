@@ -34,8 +34,8 @@ VENDOR = {'shimadzu_txt': read_shimadzu_txt, 'nirskit_mat': read_nirskit_mat, 'h
 from .snirf_io import read_snirf, sanitized_copy, source_event_rows, write_snirf
 from .stage import Stager
 
-R5 = '/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103'
-R6 = '/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104'
+R5 = '<workspace>'
+R6 = '<workspace>'
 CENSUS = f'{R5}/census/fnirs_datasets_papers.csv'
 RECDIR = f'{R5}/census/measure3/rec'
 FORMAT_PRIORITY = ['snirf', 'nirs', 'nirx']

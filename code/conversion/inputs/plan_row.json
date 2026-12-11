@@ -13,6 +13,6 @@
  "size_gb": "0.49",
  "n_files": "20",
  "bids_compliant": "partial",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/figshare/31871557",
+ "local_path": "<workspace>",
  "title": "fNIRS based dataset for motor task"
 }

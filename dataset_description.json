@@ -9,7 +9,7 @@
     "Nazeer, Hammad"
   ],
   "ReferencesAndLinks": [
-    "https://doi.org/10.6084/m9.figshare.31871557",
+    "https://doi.org/10.6084/m9.figshare.31871557.v1",
     "https://doi.org/10.1109/access.2024.3443066"
   ],
   "GeneratedBy": [
@@ -22,16 +22,17 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "10.6084/m9.figshare.31871557",
-      "URL": "https://doi.org/10.6084/m9.figshare.31871557"
+      "DOI": "10.6084/m9.figshare.31871557.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.31871557.v1",
+      "Version": "1"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1109/access.2024.3443066).",
+  "HowToAcknowledge": "Please cite the original upstream dataset (\"fNIRS based dataset for motor task\", https://doi.org/10.6084/m9.figshare.31871557.v1, Version 1) and the associated publication (https://doi.org/10.1109/access.2024.3443066).",
   "EthicsApprovals": [
-    "The experiment was approved by the Ethical Committee, Air University under approval number AU/EA/2021/03/002."
+    "Approval of all ethical and experimental procedures and protocols was granted by the Ethical Committee, Air University under Approval No. AU/EA/2021/03/002, and performed in line with the Declaration of Helsinki."
   ],
   "Funding": [
     "Gulf University for Science and Technology"
   ],
-  "Version": "1.0.14"
+  "Version": "1.0.15"
 }

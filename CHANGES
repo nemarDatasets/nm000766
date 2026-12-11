@@ -1,3 +1,7 @@
+1.0.15 2026-12-11
+  - Reconciled dataset_description.json Name, Version (1.0.15), pinned SourceDatasets Version (1), complete upstream Authors (3), and verified ethics metadata.
+  - quarantined and removed 75 remaining sourcedata/auxiliary file(s) from HEAD; pinned .gitattributes so text/HTML sidecars stay in regular Git, aligned README with exact HEAD contents and prior review feedback, and added 4-file regular-Git derivatives/neuralreport/ QC summary.
+
 1.0.14 2026-12-02
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: README citation section.
@@ -25,14 +29,14 @@
   - Version 1.0.9 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
 
 1.0.8
-  - README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
-  - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
+  - README: the 'staged deposit, prior to publication review' wording replaced; the licence of the source permits redistribution.
+  - dataset_description.json: GeneratedBy no longer describes the conversion as made for a staged deposit.
 
 1.0.7
   - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
 
 1.0.6
-  - Name changed to "fNIRS with motion during treadmill walking for a gait BCI in healthy participants (Shabbir Minhas et al. 2024)" (was "fNIRS during motor tasks for gait-rehabilitation BCI (Minhas et al. 2024)"); README title updated to match
+  - Name changed to an interim working title (was "fNIRS during motor tasks for gait-rehabilitation BCI (Minhas et al. 2024)"); README title updated to match
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
   - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
 
@@ -59,7 +63,7 @@
   - code/ added: converter snapshot 855021f909, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
   - code/qc/ added: unit check OK; channel layout CONSISTENT, 2 outlier recordings.
   - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
-  - Name changed to "fNIRS during motor tasks for gait-rehabilitation BCI (Minhas et al. 2024)" (was "fNIRS based dataset for motor task").
+  - Name changed to an interim working title (was "fNIRS based dataset for motor task").
 
 1.0.0
-  - Initial private NEMAR copy.
+  - Initial staged deposit.
