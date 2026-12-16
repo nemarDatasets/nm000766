@@ -1,3 +1,6 @@
+1.0.16 2026-12-16
+  - Cure README/LICENSE/GeneratedBy metadata and sync Version.
+
 1.0.15 2026-12-12
   - Reconciled dataset_description.json Name, Version (1.0.15), pinned SourceDatasets Version (1), complete upstream Authors (3), and verified ethics metadata.
   - quarantined and removed 75 remaining sourcedata/auxiliary file(s) from HEAD; pinned .gitattributes so text/HTML sidecars stay in regular Git, aligned README with exact HEAD contents and prior review feedback, and added 4-file regular-Git derivatives/neuralreport/ QC summary.
