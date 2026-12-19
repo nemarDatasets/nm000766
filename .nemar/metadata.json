@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS based dataset for motor task",
-  "description": "A continuous-wave fNIRS dataset recorded from 20 participants performing a treadmill-walking motor task, acquired with a NIRx NIRSport2 system (8 sources, 8 detectors, 760 and 850 nm). The data are a BIDS-NIRS conversion of the public figshare release, stored as SNIRF files and accompanied by montage and quality-control derivatives. The dataset supports fNIRS-based brain-computer interface research for gait rehabilitation.",
-  "methods_description": "Raw continuous-wave fNIRS was recorded with a NIRx NIRSport2 at 10.1725 Hz using 8 sources and 8 detectors, giving 20 source-detector pairs at 760 and 850 nm (40 channels). Participants performed a treadmill-walking motor task. Recordings were converted to BIDS-NIRS (SNIRF 1.1) with measurement dates coarsened to January 1 of the recording year.",
+  "description": "A continuous-wave fNIRS dataset of 20 participants performing a treadmill-walking motor task, recorded with a NIRx NIRSport2 system (8 sources, 8 detectors, 760 and 850 nm). The data are a BIDS-NIRS conversion of the original Figshare release and comprise 20 SNIRF recordings totaling about 2.56 hours. The dataset supports fNIRS-based brain-computer interface research for gait rehabilitation.",
+  "methods_description": "Continuous-wave fNIRS was acquired with a NIRx NIRSport2 at 10.1725 Hz using 8 sources and 8 detectors (20 source-detector pairs, 40 channels at 760 and 850 nm) during treadmill walking. Raw SNIRF recordings were converted to BIDS-NIRS, with measurement dates coarsened to January 1 of the recording year, and a quality-control summary was produced.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,9 +25,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "functional near-infrared spectroscopy"
     },
     {
       "term": "motor task"
@@ -93,5 +91,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "9e7100a0363fd4e807c4b0fb685aca7266aabf89cef33b324ebb075102a8be13"
+  "source_hash": "8ef9649ebe29e2f59013dcb02dd331f56012ad3770090550a11b07f5fb2a1aea"
 }
